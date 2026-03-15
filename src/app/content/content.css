@@ -1,0 +1,16 @@
+.content{
+  padding:40px;
+  max-width:900px;
+  margin:auto;
+  line-height:1.6;
+}
+
+.content h2{
+  color:#222;
+  margin-bottom:15px;
+}
+
+.content h3{
+  margin-top:25px;
+  color:#444;
+}

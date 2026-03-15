@@ -1,0 +1,19 @@
+.banner{
+  text-align:center;
+  background:#f4f4f4;
+  padding:20px;
+}
+
+.banner img{
+  width:80%;
+  max-width:700px;
+  border-radius:10px;
+}
+
+.banner-text{
+  margin-top:15px;
+}
+
+.banner-text h2{
+  color:#333;
+}
